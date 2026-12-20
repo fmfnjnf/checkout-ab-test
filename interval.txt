@@ -1,0 +1,2 @@
+Difference B-A (pp): 0.72
+95% CI (pp): [-0.22, 1.66]
